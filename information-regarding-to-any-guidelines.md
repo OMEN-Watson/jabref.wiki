@@ -1,0 +1,1 @@
+[how to contribute](https://devdocs.jabref.org/contributing)
